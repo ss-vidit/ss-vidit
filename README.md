@@ -22,7 +22,6 @@ I'm currently focused on becoming a strong Software Engineer through consistent 
 - 🔭 Building backend skills with **Node.js & Express**
 - 💻 Solved **50+ LeetCode** problems
 - 🎯 Goal: Secure an **off-campus SWE Internship (2027)**
-- 🎭 Performed at **IIT Kharagpur Spring Fest 2026**
 - ⚡ Next up: full-stack projects combining **React** with my own backend
 
 ---
