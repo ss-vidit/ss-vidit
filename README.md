@@ -1,14 +1,14 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero.png" width="100%" alt="Vidit Singh Sisodia, B.Tech CSE at KIIT University. I build full stack products and ship them live.">
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero.png?v=2" width="100%" alt="Vidit Singh Sisodia, B.Tech CSE at KIIT University. I build full stack products and ship them live.">
 
-[Selected work](#selected-work) &nbsp;·&nbsp; [GitHub](https://github.com/ss-vidit) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/ss_prateek/)
+[Selected work](#selected-work) &nbsp;Â·&nbsp; [GitHub](https://github.com/ss-vidit) &nbsp;Â·&nbsp; [LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) &nbsp;Â·&nbsp; [LeetCode](https://leetcode.com/u/ss_prateek/)
 
 </div>
 
 <p align="center">
-  <strong>2</strong> products live &nbsp;·&nbsp;
-  <strong>50+</strong> LeetCode problems &nbsp;·&nbsp;
+  <strong>2</strong> products live &nbsp;Â·&nbsp;
+  <strong>50+</strong> LeetCode problems &nbsp;Â·&nbsp;
   <strong>15</strong> backend tests in CI
 </p>
 
@@ -26,13 +26,13 @@
 
 ### LibroLab
 
-<a href="https://prateekss.pythonanywhere.com/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/librolab.png" width="100%" alt="LibroLab: used books found in your city. Three app screens show the welcome screen, the city feed, and selling a book."></a>
+<a href="https://prateekss.pythonanywhere.com/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/librolab.png?v=2" width="100%" alt="LibroLab: used books found in your city. Three app screens show the welcome screen, the city feed, and selling a book."></a>
 
 **A city based marketplace for used books.** Readers list a book with photos, message a local buyer, and meet to hand it over. No delivery, no platform checkout, no ad tracking.
 
 | | |
 | :--- | :--- |
-| **Live** | [Landing page](https://prateekss.pythonanywhere.com/) · [Installable PWA](https://prateekss.pythonanywhere.com/app/) · [Android APK](https://prateekss.pythonanywhere.com/downloads/LibroLab-v1.1.apk) |
+| **Live** | [Landing page](https://prateekss.pythonanywhere.com/) Â· [Installable PWA](https://prateekss.pythonanywhere.com/app/) Â· [Android APK](https://prateekss.pythonanywhere.com/downloads/LibroLab-v1.1.apk) |
 | **Source** | [github.com/ss-vidit/LibroLab](https://github.com/ss-vidit/LibroLab) |
 | **Stack** | Python standard library API, SQLite in WAL mode, vanilla JavaScript PWA, Android WebView |
 | **Scope** | Four cities, listings with photos, chat, favorites, ratings, reports, an admin dashboard, and a sold listing purge |
@@ -52,7 +52,7 @@ AI made the loop faster. Tests, a live deploy, and a real support inbox decided 
 
 ### PSS Player
 
-<a href="https://ss-vidit.github.io/PSS_Player/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/pss-player.png" width="100%" alt="PSS Player: a glassmorphic music player in the browser, shown with a screenshot of the player workspace."></a>
+<a href="https://ss-vidit.github.io/PSS_Player/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/pss-player.png?v=2" width="100%" alt="PSS Player: a glassmorphic music player in the browser, shown with a screenshot of the player workspace."></a>
 
 **A glassmorphic music player that runs in the browser.** Built around the YouTube IFrame API with plain HTML, CSS, and JavaScript.
 
@@ -95,14 +95,14 @@ That is the workflow I want to bring to a team: fast, honest, and accountable fo
 
 | Skill | Progress |
 | :--- | :--- |
-| Python | `████████████░░░░░░░░` |
-| C | `████████████░░░░░░░░` |
-| Java | `████████░░░░░░░░░░░░` |
-| HTML | `████████████████░░░░` |
-| CSS | `████████████████░░░░` |
-| JavaScript | `████████████████░░░░` |
-| DSA | `████████████░░░░░░░░` |
-| React | `████░░░░░░░░░░░░░░░░` |
+| Python | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
+| C | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
+| Java | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
+| HTML | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘` |
+| CSS | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘` |
+| JavaScript | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘` |
+| DSA | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
+| React | `â–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
 
 ## GitHub
 
