@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/banner.svg" width="100%" alt="Vidit Singh Sisodia, Full Stack Developer" />
+<img src="https://github.com/ss-vidit/ss-vidit/blob/main/assets/banner.png" width="100%" alt="Vidit Singh Sisodia, Full Stack Developer" />
 
 <br/>
 
