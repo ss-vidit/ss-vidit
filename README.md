@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero.png?v=2" width="100%" alt="Vidit Singh Sisodia, B.Tech CSE at KIIT University. I build full stack products and ship them live.">
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero-v2.png" width="100%" alt="Vidit Singh Sisodia, B.Tech CSE at KIIT University. I build full stack products and ship them live.">
 
 [Selected work](#selected-work) &nbsp;Â·&nbsp; [GitHub](https://github.com/ss-vidit) &nbsp;Â·&nbsp; [LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) &nbsp;Â·&nbsp; [LeetCode](https://leetcode.com/u/ss_prateek/)
 
@@ -26,7 +26,7 @@
 
 ### LibroLab
 
-<a href="https://prateekss.pythonanywhere.com/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/librolab.png?v=2" width="100%" alt="LibroLab: used books found in your city. Three app screens show the welcome screen, the city feed, and selling a book."></a>
+<a href="https://prateekss.pythonanywhere.com/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/librolab-v2.png" width="100%" alt="LibroLab: used books found in your city. Three app screens show the welcome screen, the city feed, and selling a book."></a>
 
 **A city based marketplace for used books.** Readers list a book with photos, message a local buyer, and meet to hand it over. No delivery, no platform checkout, no ad tracking.
 
@@ -52,7 +52,7 @@ AI made the loop faster. Tests, a live deploy, and a real support inbox decided 
 
 ### PSS Player
 
-<a href="https://ss-vidit.github.io/PSS_Player/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/pss-player.png?v=2" width="100%" alt="PSS Player: a glassmorphic music player in the browser, shown with a screenshot of the player workspace."></a>
+<a href="https://ss-vidit.github.io/PSS_Player/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/pss-player-v2.png" width="100%" alt="PSS Player: a glassmorphic music player in the browser, shown with a screenshot of the player workspace."></a>
 
 **A glassmorphic music player that runs in the browser.** Built around the YouTube IFrame API with plain HTML, CSS, and JavaScript.
 
