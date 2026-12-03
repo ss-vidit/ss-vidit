@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero-v2.png" width="100%" alt="Vidit Singh Sisodia, Full Stack Developer" />
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/banner.svg" width="100%" alt="Vidit Singh Sisodia, Full Stack Developer" />
 
 <br/>
 
@@ -12,10 +12,10 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/2-Products%20Live-F2C46D?style=for-the-badge&labelColor=10131A" alt="2 products live" />
-<img src="https://img.shields.io/badge/15-Integration%20Tests-F2C46D?style=for-the-badge&labelColor=10131A" alt="15 integration tests" />
-<img src="https://img.shields.io/badge/CI-Ubuntu%20%2B%20Windows-F2C46D?style=for-the-badge&labelColor=10131A" alt="CI on Ubuntu and Windows" />
-<img src="https://img.shields.io/badge/Open%20to-SWE%20Internships%202027-F2C46D?style=for-the-badge&labelColor=10131A" alt="Open to SWE internships 2027" />
+<img src="https://img.shields.io/badge/2-Products%20Live-2DD4BF?style=for-the-badge&labelColor=10131A" alt="2 products live" />
+<img src="https://img.shields.io/badge/15-Integration%20Tests-2DD4BF?style=for-the-badge&labelColor=10131A" alt="15 integration tests" />
+<img src="https://img.shields.io/badge/CI-Ubuntu%20%2B%20Windows-2DD4BF?style=for-the-badge&labelColor=10131A" alt="CI on Ubuntu and Windows" />
+<img src="https://img.shields.io/badge/Open%20to-SWE%20Internships%202027-2DD4BF?style=for-the-badge&labelColor=10131A" alt="Open to SWE internships 2027" />
 
 </div>
 
@@ -177,18 +177,18 @@ React, Node.js, Express, Java, DSA, and backend engineering.
 <div align="center">
 
 <a href="https://www.linkedin.com/in/viditsinghsisodia/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-F2C46D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10131A" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-2DD4BF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10131A" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/ss-vidit">
-<img src="https://img.shields.io/badge/GitHub-Follow-F2C46D?style=for-the-badge&logo=github&logoColor=white&labelColor=10131A" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-2DD4BF?style=for-the-badge&logo=github&logoColor=white&labelColor=10131A" alt="GitHub"/>
 </a>
 <a href="mailto:YOUR_EMAIL_HERE">
-<img src="https://img.shields.io/badge/Email-Get%20in%20touch-F2C46D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10131A" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Get%20in%20touch-2DD4BF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10131A" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2C46D,100:10131A&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,100:8B5CF6&height=100&section=footer" width="100%" alt=""/>
 
 <sub>Thanks for visiting.</sub>
 
