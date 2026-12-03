@@ -4,12 +4,6 @@
 
 <br/>
 
-<a href="#selected-work">Selected Work</a> &nbsp;·&nbsp;
-<a href="#how-i-build">How I Build</a> &nbsp;·&nbsp;
-<a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/viditsinghsisodia/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://leetcode.com/u/ss_prateek/">LeetCode</a>
-
 <br/><br/>
 
 <img src="https://img.shields.io/badge/2-Products%20Live-2DD4BF?style=for-the-badge&labelColor=10131A" alt="2 products live" />
