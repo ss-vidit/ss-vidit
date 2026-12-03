@@ -1,14 +1,8 @@
 <div align="center">
 
-# Vidit Singh Sisodia
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero.png" width="100%" alt="Vidit Singh Sisodia, B.Tech CSE at KIIT University. I build full stack products and ship them live.">
 
-**B.Tech CSE at KIIT University** · Bhubaneswar, India
-
-I build and ship full stack products, from the first database table to the live deploy.
-
-[Selected work](#selected-work) · [GitHub](https://github.com/ss-vidit) · [LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) · [LeetCode](https://leetcode.com/u/ss_prateek/)
-
-<img src="https://img.shields.io/badge/Open_to_SWE_internships_2027-8A5A16?style=flat-square" alt="Open to SWE internships for 2027">
+[Selected work](#selected-work) &nbsp;·&nbsp; [GitHub](https://github.com/ss-vidit) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/ss_prateek/)
 
 </div>
 
@@ -32,15 +26,9 @@ I build and ship full stack products, from the first database table to the live 
 
 ### LibroLab
 
-**A city based marketplace for used books.** Readers list a book with photos, message a local buyer, and meet to hand it over. No delivery, no platform checkout, no ad tracking.
+<a href="https://prateekss.pythonanywhere.com/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/librolab.png" width="100%" alt="LibroLab: used books found in your city. Three app screens show the welcome screen, the city feed, and selling a book."></a>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ss-vidit/LibroLab/main/android/store/screenshots/1-welcome.png" width="108" alt="LibroLab welcome screen">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/ss-vidit/LibroLab/main/android/store/screenshots/2-home.png" width="108" alt="LibroLab city feed">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/ss-vidit/LibroLab/main/android/store/screenshots/3-sell.png" width="108" alt="LibroLab sell screen">
-</p>
+**A city based marketplace for used books.** Readers list a book with photos, message a local buyer, and meet to hand it over. No delivery, no platform checkout, no ad tracking.
 
 | | |
 | :--- | :--- |
@@ -63,6 +51,8 @@ AI made the loop faster. Tests, a live deploy, and a real support inbox decided 
 - Running a live service on a free host, including support and admin tasks.
 
 ### PSS Player
+
+<a href="https://ss-vidit.github.io/PSS_Player/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/pss-player.png" width="100%" alt="PSS Player: a glassmorphic music player in the browser, shown with a screenshot of the player workspace."></a>
 
 **A glassmorphic music player that runs in the browser.** Built around the YouTube IFrame API with plain HTML, CSS, and JavaScript.
 
