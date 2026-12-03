@@ -1,150 +1,269 @@
-﻿<div align="center">
+ <div align="center">
 
-<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero-v2.png" width="100%" alt="Vidit Singh Sisodia, B.Tech CSE at KIIT University. I build full stack products and ship them live.">
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero-v2.png" width="100%" alt="Vidit Singh Sisodia — Full Stack Developer" />
 
-[Selected work](#selected-work) &nbsp;Â·&nbsp; [GitHub](https://github.com/ss-vidit) &nbsp;Â·&nbsp; [LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) &nbsp;Â·&nbsp; [LeetCode](https://leetcode.com/u/ss_prateek/)
+<br/>
+
+<a href="#selected-work">Selected Work</a> &nbsp;✦&nbsp;
+<a href="https://github.com/ss-vidit">GitHub</a> &nbsp;✦&nbsp;
+<a href="https://www.linkedin.com/in/viditsinghsisodia/">LinkedIn</a> &nbsp;✦&nbsp;
+<a href="https://leetcode.com/u/ss_prateek/">LeetCode</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/2-Products%20Live-00E5FF?style=for-the-badge&labelColor=10131A" />
+<img src="https://img.shields.io/badge/50+-LeetCode%20Problems-A78BFA?style=for-the-badge&labelColor=10131A" />
+<img src="https://img.shields.io/badge/15-Backend%20Tests-22C55E?style=for-the-badge&labelColor=10131A" />
+
+<br/><br/>
+
+**Building products. Solving problems. Shipping things that work.**
 
 </div>
 
-<p align="center">
-  <strong>2</strong> products live &nbsp;Â·&nbsp;
-  <strong>50+</strong> LeetCode problems &nbsp;Â·&nbsp;
-  <strong>15</strong> backend tests in CI
-</p>
+---
 
-## Now
+## ✦ NOW
 
-| | |
-| :--- | :--- |
-| **Building** | LibroLab, a city based used book marketplace, live as a PWA and an Android app |
-| **Learning** | Node.js, Express, and React, with Java and DSA in daily practice |
-| **Open to** | SWE internships for 2027 |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🚀 BUILDING**
+
+LibroLab
+
+A city-based used-book marketplace, live as a PWA and Android app.
+
+</td>
+<td width="33%" valign="top">
+
+**📚 LEARNING**
+
+React · Node.js · Express
+
+Java · DSA · Backend Engineering
+
+</td>
+<td width="33%" valign="top">
+
+**🎯 LOOKING FOR**
+
+SWE Internships 2027
+
+Open to building, learning, and collaborating.
+
+</td>
+</tr>
+</table>
 
 > I would rather ship one working product than collect ten tutorials.
 
-## Selected work
+---
 
-### LibroLab
+## ✦ SELECTED WORK
 
-<a href="https://prateekss.pythonanywhere.com/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/librolab-v2.png" width="100%" alt="LibroLab: used books found in your city. Three app screens show the welcome screen, the city feed, and selling a book."></a>
+### 01 / LibroLab
 
-**A city based marketplace for used books.** Readers list a book with photos, message a local buyer, and meet to hand it over. No delivery, no platform checkout, no ad tracking.
+<a href="https://prateekss.pythonanywhere.com/">
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/librolab-v2.png" width="100%" alt="LibroLab project preview"/>
+</a>
 
-| | |
-| :--- | :--- |
-| **Live** | [Landing page](https://prateekss.pythonanywhere.com/) Â· [Installable PWA](https://prateekss.pythonanywhere.com/app/) Â· [Android APK](https://prateekss.pythonanywhere.com/downloads/LibroLab-v1.1.apk) |
-| **Source** | [github.com/ss-vidit/LibroLab](https://github.com/ss-vidit/LibroLab) |
-| **Stack** | Python standard library API, SQLite in WAL mode, vanilla JavaScript PWA, Android WebView |
-| **Scope** | Four cities, listings with photos, chat, favorites, ratings, reports, an admin dashboard, and a sold listing purge |
-| **Quality** | 15 backend integration tests, GitHub Actions on Ubuntu and Windows, scrypt password hashing, token sessions, and rate limits |
-| **Build style** | AI assisted and human directed. I set the product scope, data model, API, interface, and deployment |
+**A city-based marketplace for used books.**
 
-<img src="https://github.com/ss-vidit/LibroLab/actions/workflows/tests.yml/badge.svg" alt="LibroLab tests">
+Readers list books with photos, connect with local buyers, and meet to exchange them. No delivery, no platform checkout, no ad tracking.
 
-AI made the loop faster. Tests, a live deploy, and a real support inbox decided what stayed.
+**🔗 Explore**
 
-#### What I took from it
+[Live Website](https://prateekss.pythonanywhere.com/) · [Installable PWA](https://prateekss.pythonanywhere.com/app/) · [Android APK](https://prateekss.pythonanywhere.com/downloads/LibroLab-v1.1.apk) · [Source Code](https://github.com/ss-vidit/LibroLab)
 
-- Marketplace data modeling: users, listings, chats, reports, favorites, and ratings in one schema.
-- Shipping one codebase as a PWA and an Android app.
-- Testing an API end to end and running CI on two operating systems.
-- Running a live service on a free host, including support and admin tasks.
+**⚡ Tech Stack**
 
-### PSS Player
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=00E5FF)
+![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=00E5FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=FACC15)
+![Android](https://img.shields.io/badge/Android-18181B?style=flat-square&logo=android&logoColor=22C55E)
 
-<a href="https://ss-vidit.github.io/PSS_Player/"><img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/pss-player-v2.png" width="100%" alt="PSS Player: a glassmorphic music player in the browser, shown with a screenshot of the player workspace."></a>
+| Area | Implementation |
+|:---|:---|
+| Backend | Python standard library API |
+| Database | SQLite in WAL mode |
+| Frontend | Vanilla JavaScript PWA |
+| Android | Android WebView |
+| Coverage | Four cities |
+| Features | Listings, photos, chat, favorites, ratings, reports, admin dashboard |
+| Testing | 15 backend integration tests |
+| CI/CD | GitHub Actions on Ubuntu and Windows |
+| Security | scrypt password hashing, token sessions, rate limits |
 
-**A glassmorphic music player that runs in the browser.** Built around the YouTube IFrame API with plain HTML, CSS, and JavaScript.
+<img src="https://github.com/ss-vidit/LibroLab/actions/workflows/tests.yml/badge.svg" alt="LibroLab tests"/>
 
-| | |
-| :--- | :--- |
-| **Live** | [Play it](https://ss-vidit.github.io/PSS_Player/) |
-| **Source** | [github.com/ss-vidit/PSS_Player](https://github.com/ss-vidit/PSS_Player) |
-| **Features** | YouTube playback, animated ambient background, Google Apps Script authentication, persistent login, custom seek bar, audio visualizer |
-| **Details** | Glass interface, responsive layout, no framework, no build step |
+**What I learned**
 
-## How I build
+- Marketplace data modeling and relational database design.
+- Shipping one codebase as a PWA and Android application.
+- End-to-end API testing and cross-platform CI.
+- Managing a deployed product, including support and administration.
 
-I am early in my career. I use every tool available to close the gap between learning and shipping, and I am direct about it.
+<sub>AI-assisted and human-directed development. I own the product scope, architecture, data model, API, interface, and deployment decisions.</sub>
 
-- **Ship the smallest real version.** LibroLab has no checkout and no delivery, so the product could be finished, deployed, and used.
-- **Use AI for speed, keep judgment for the decisions.** I direct the architecture, data model, and interface. AI helps me draft and iterate. Tests, code review, and a live deploy decide what ships.
-- **Own the whole path.** Scope, API, database, frontend, Android build, deployment, and support. I can walk through the parts I designed and the tradeoffs behind them.
+---
 
-That is the workflow I want to bring to a team: fast, honest, and accountable for the result.
+### 02 / PSS Player
 
-## Tech stack
+<a href="https://ss-vidit.github.io/PSS_Player/">
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/pss-player-v2.png" width="100%" alt="PSS Player project preview"/>
+</a>
 
-**Languages**
+**A glassmorphic music player that runs in your browser.**
 
-![Python](https://img.shields.io/badge/Python-1A222C?style=flat-square&logo=python&logoColor=F5C46B)
-![C](https://img.shields.io/badge/C-1A222C?style=flat-square&logo=c&logoColor=F5C46B)
-![Java](https://img.shields.io/badge/Java-1A222C?style=flat-square&logo=openjdk&logoColor=F5C46B)
-![HTML5](https://img.shields.io/badge/HTML5-1A222C?style=flat-square&logo=html5&logoColor=F5C46B)
-![CSS3](https://img.shields.io/badge/CSS3-1A222C?style=flat-square&logo=css3&logoColor=F5C46B)
-![JavaScript](https://img.shields.io/badge/JavaScript-1A222C?style=flat-square&logo=javascript&logoColor=F5C46B)
+An interactive music experience built around the YouTube IFrame API, with a custom interface and ambient visuals.
 
-**Currently learning**
+**🔗 Explore**
 
-![React](https://img.shields.io/badge/React-11161D?style=flat-square&logo=react&logoColor=9AA4B2)
-![Node.js](https://img.shields.io/badge/Node.js-11161D?style=flat-square&logo=nodedotjs&logoColor=9AA4B2)
-![Express](https://img.shields.io/badge/Express-11161D?style=flat-square&logo=express&logoColor=9AA4B2)
-![MongoDB](https://img.shields.io/badge/MongoDB-11161D?style=flat-square&logo=mongodb&logoColor=9AA4B2)
+[Play Live](https://ss-vidit.github.io/PSS_Player/) · [Source Code](https://github.com/ss-vidit/PSS_Player)
 
-## Learning progress
+**⚡ Features**
+
+- YouTube IFrame API playback.
+- Animated ambient background.
+- Google Apps Script authentication.
+- Persistent login.
+- Custom seek bar and audio visualizer.
+- Responsive glassmorphic interface.
+
+**Tech Stack**
+
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=F97316)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=FACC15)
+
+---
+
+## ✦ HOW I BUILD
+
+I'm early in my career, and I believe the best way to learn engineering is to build and ship real products.
+
+**01 — Build, don't just watch**
+
+I focus on turning concepts into working applications instead of endlessly following tutorials.
+
+**02 — AI for speed, engineering for judgment**
+
+I use AI-assisted development to accelerate iteration while taking responsibility for architecture, implementation, testing, and deployment.
+
+**03 — Own the entire process**
+
+From product scope and database design to APIs, frontend, Android builds, deployment, and support.
+
+**04 — Test what you ship**
+
+A working demo is not enough. I care about integration tests, CI pipelines, and the reliability of a live application.
+
+---
+
+## ✦ TECH STACK
+
+**Languages & Core**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,java,html,css,js&theme=dark" />
+</p>
+
+**Currently Exploring**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,sqlite&theme=dark" />
+</p>
+
+---
+
+## ✦ LEARNING PROGRESS
 
 | Skill | Progress |
-| :--- | :--- |
-| Python | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
-| C | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
-| Java | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
-| HTML | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘` |
-| CSS | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘` |
-| JavaScript | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘` |
-| DSA | `â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
-| React | `â–ˆâ–ˆâ–ˆâ–ˆâ–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘â–‘` |
+|:---|:---|
+| Python | `████████████░░░░░░░░` |
+| C | `████████████░░░░░░░░` |
+| Java | `████████░░░░░░░░░░░░` |
+| HTML | `████████████████░░░░` |
+| CSS | `████████████████░░░░` |
+| JavaScript | `████████████████░░░░` |
+| DSA | `████████████░░░░░░░░` |
+| React | `████░░░░░░░░░░░░░░░░` |
 
-## GitHub
+---
 
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ss-vidit&theme=github_dark" alt="GitHub stats for ss-vidit">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ss-vidit&theme=github_dark" alt="Repository languages for ss-vidit">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ss-vidit&theme=dark&hide_border=true&background=0B0F14&ring=F5C46B&fire=F5C46B&currStreakLabel=F5C46B&sideLabels=9AA4B2&dates=6B7280&currStreakNum=E5E7EB&sideNums=E5E7EB" alt="GitHub streak for ss-vidit">
-</p>
-
-## LeetCode
-
-<p align="center">
-  <a href="https://leetcode.com/u/ss_prateek/"><img src="https://leetcard.jacoblin.cool/ss_prateek?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats for ss_prateek"></a>
-</p>
-
-## 2026 roadmap
-
-| Status | Milestone |
-| :--- | :--- |
-| Done | Build and deploy PSS Player |
-| In progress | Complete Java, OOP and Collections |
-| In progress | Master DSA, 250+ LeetCode problems |
-| In progress | Learn Node.js and Express |
-| In progress | Learn React |
-| Next | Build a full stack MERN project |
-| Goal | Secure an off campus SWE internship for 2027 |
-
-## Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/viditsinghsisodia/"><img src="https://img.shields.io/badge/LinkedIn-0B0F14?style=flat-square&logo=linkedin&logoColor=F5C46B" alt="LinkedIn"></a>
-  <a href="https://github.com/ss-vidit"><img src="https://img.shields.io/badge/GitHub-0B0F14?style=flat-square&logo=github&logoColor=F5C46B" alt="GitHub"></a>
-  <a href="https://www.instagram.com/ss_prateek/"><img src="https://img.shields.io/badge/Instagram-0B0F14?style=flat-square&logo=instagram&logoColor=F5C46B" alt="Instagram"></a>
-</p>
+## ✦ GITHUB ACTIVITY
 
 <div align="center">
 
-**Grooving through the code.**
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ss-vidit&theme=github_dark" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ss-vidit&theme=github_dark" />
 
-<sub>Thanks for visiting.</sub>
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=ss-vidit&theme=dark&hide_border=true&background=0B0F14&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF&sideLabels=9AA4B2&dates=6B7280&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ss-vidit&bg_color=0b0f14&color=00e5ff&line=a78bfa&point=ffffff&area=true&hide_border=true" />
+
+</div>
+
+---
+
+## ✦ LEETCODE
+
+<div align="center">
+
+<a href="https://leetcode.com/u/ss_prateek/">
+<img src="https://leetcard.jacoblin.cool/ss_prateek?theme=dark&font=Fira%20Code&ext=heatmap" width="95%" />
+</a>
+
+</div>
+
+---
+
+## ✦ 2026 ROADMAP
+
+| Status | Milestone |
+|:---|:---|
+| ✅ Done | Build and deploy PSS Player |
+| 🔄 In Progress | Complete Java, OOP and Collections |
+| 🔄 In Progress | Master DSA — 250+ LeetCode problems |
+| 🔄 In Progress | Learn Node.js and Express |
+| 🔄 In Progress | Learn React |
+| ⏳ Next | Build a full-stack MERN project |
+| 🎯 Goal | Secure an off-campus SWE internship for 2027 |
+
+---
+
+## ✦ CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/viditsinghsisodia/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-00E5FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10131A"/>
+</a>
+<a href="https://github.com/ss-vidit">
+<img src="https://img.shields.io/badge/GitHub-Follow-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=10131A"/>
+</a>
+<a href="https://www.instagram.com/ss_prateek/">
+<img src="https://img.shields.io/badge/Instagram-Follow-F472B6?style=for-the-badge&logo=instagram&logoColor=white&labelColor=10131A"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:6366F1,100:A78BFA&height=120&section=footer" width="100%"/>
+
+**Grooving through the code.** 🎧
+
+<sub>Thanks for visiting · Built with curiosity and caffeine.</sub>
 
 </div>
