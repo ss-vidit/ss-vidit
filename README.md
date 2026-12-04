@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero.svg" width="100%" alt="Vidit Singh Sisodia, full stack developer and B.Tech CSE student at KIIT University, open to SWE internships in 2027" />
+<h1>Vidit Singh Sisodia</h1>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Geist&size=20&duration=1600&pause=2000&color=059669&center=true&vCenter=true&width=560&height=36&lines=Full+stack+developer+%C2%B7+B.Tech+CSE+at+KIIT+University&repeat=false" alt="Full stack developer, B.Tech CSE at KIIT University" />
+
+<p>Bhubaneswar, India &nbsp;·&nbsp; Open to software engineering internships in 2027</p>
 
 [LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) &nbsp;·&nbsp; [GitHub](https://github.com/ss-vidit) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/ss_prateek/) &nbsp;·&nbsp; [Email](mailto:viditsinghsisodia@gmail.com)
 
