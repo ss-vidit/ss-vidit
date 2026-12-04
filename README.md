@@ -45,7 +45,7 @@ Readers list books with photos, message nearby buyers, and meet in person to exc
 
 | Users | Listings | Cities | Completed exchanges |
 | :---: | :---: | :---: | :---: |
-| [X] | [X] | 4 | [X] |
+| 6 | 1 | 4 | 1 |
 
 **What it does**
 
