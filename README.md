@@ -1,15 +1,21 @@
 <div align="center">
 
-<img src="https://github.com/ss-vidit/ss-vidit/blob/main/assets/banner.png" width="100%" alt="Vidit Singh Sisodia, Full Stack Developer" />
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/hero.svg" width="100%" alt="Vidit Singh Sisodia, Full Stack Developer" />
 
 <br/>
 
+<a href="#selected-work">Selected Work</a> &nbsp;·&nbsp;
+<a href="#how-i-build">How I Build</a> &nbsp;·&nbsp;
+<a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/viditsinghsisodia/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://leetcode.com/u/ss_prateek/">LeetCode</a>
+
 <br/><br/>
 
-<img src="https://img.shields.io/badge/2-Products%20Live-2DD4BF?style=for-the-badge&labelColor=10131A" alt="2 products live" />
-<img src="https://img.shields.io/badge/15-Integration%20Tests-2DD4BF?style=for-the-badge&labelColor=10131A" alt="15 integration tests" />
-<img src="https://img.shields.io/badge/CI-Ubuntu%20%2B%20Windows-2DD4BF?style=for-the-badge&labelColor=10131A" alt="CI on Ubuntu and Windows" />
-<img src="https://img.shields.io/badge/Open%20to-SWE%20Internships%202027-2DD4BF?style=for-the-badge&labelColor=10131A" alt="Open to SWE internships 2027" />
+<img src="https://img.shields.io/badge/2-Products%20Live-34D399?style=for-the-badge&labelColor=10131A" alt="2 products live" />
+<img src="https://img.shields.io/badge/15-Integration%20Tests-34D399?style=for-the-badge&labelColor=10131A" alt="15 integration tests" />
+<img src="https://img.shields.io/badge/CI-Ubuntu%20%2B%20Windows-34D399?style=for-the-badge&labelColor=10131A" alt="CI on Ubuntu and Windows" />
+<img src="https://img.shields.io/badge/Open%20to-SWE%20Internships%202027-34D399?style=for-the-badge&labelColor=10131A" alt="Open to SWE internships 2027" />
 
 </div>
 
@@ -18,6 +24,12 @@
 I'm a B.Tech CSE student at KIIT University, Bhubaneswar. I build full stack products, ship them live, and keep them running. My work covers the whole path: data modeling, API design, testing, CI, deployment, and Android packaging.
 
 > I would rather ship one working product than collect ten tutorials.
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/scan.svg" width="100%" alt="Profile scan: Vidit Singh Sisodia, Full Stack Developer, 2 live products, 15 backend tests" />
+
+</div>
 
 ---
 
@@ -52,6 +64,12 @@ React, Node.js, Express, Java, DSA, and backend engineering.
 ---
 
 ## Selected Work
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/projects.svg" width="100%" alt="Selected work: LibroLab and PSS Player, both live" />
+
+</div>
 
 ### 01 · LibroLab
 
@@ -141,6 +159,16 @@ React, Node.js, Express, Java, DSA, and backend engineering.
 
 ---
 
+## Shipping Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/activity.svg" width="100%" alt="Shipping activity grid with an animated jet" />
+
+</div>
+
+---
+
 ## Problem Solving
 
 <div align="center">
@@ -171,18 +199,18 @@ React, Node.js, Express, Java, DSA, and backend engineering.
 <div align="center">
 
 <a href="https://www.linkedin.com/in/viditsinghsisodia/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-2DD4BF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10131A" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-34D399?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=10131A" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/ss-vidit">
-<img src="https://img.shields.io/badge/GitHub-Follow-2DD4BF?style=for-the-badge&logo=github&logoColor=white&labelColor=10131A" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-34D399?style=for-the-badge&logo=github&logoColor=white&labelColor=10131A" alt="GitHub"/>
 </a>
 <a href="mailto:YOUR_EMAIL_HERE">
-<img src="https://img.shields.io/badge/Email-Get%20in%20touch-2DD4BF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10131A" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Get%20in%20touch-34D399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10131A" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,100:8B5CF6&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:34D399,100:0A0F0D&height=100&section=footer" width="100%" alt=""/>
 
 <sub>Thanks for visiting.</sub>
 
