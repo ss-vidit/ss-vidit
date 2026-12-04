@@ -4,7 +4,7 @@
 
 <br/>
 
-[Featured work](#featured-work) &nbsp;·&nbsp; [Stack](#stack) &nbsp;·&nbsp; [GitHub](#github) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/ss_prateek/) &nbsp;·&nbsp; [Email](mailto:viditsinghsisodia@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/viditsinghsisodia/) &nbsp;·&nbsp; [GitHub](https://github.com/ss-vidit) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/ss_prateek/) &nbsp;·&nbsp; [Email](mailto:viditsinghsisodia@gmail.com)
 
 </div>
 
