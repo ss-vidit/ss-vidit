@@ -157,6 +157,19 @@ React, Node.js, Express, Java, DSA, and backend engineering.
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" alt="React, Node.js, Express, MongoDB" />
 
+**Learning progress**
+
+| Skill | Progress |
+| :--- | :--- |
+| Python | `████████████░░░░░░░░` |
+| C | `████████████░░░░░░░░` |
+| Java | `████████░░░░░░░░░░░░` |
+| HTML | `████████████████░░░░` |
+| CSS | `████████████████░░░░` |
+| JavaScript | `████████████████░░░░` |
+| DSA | `████████████░░░░░░░░` |
+| React | `████░░░░░░░░░░░░░░░░` |
+
 ---
 
 ## Shipping Activity
@@ -166,6 +179,15 @@ React, Node.js, Express, Java, DSA, and backend engineering.
 <img src="https://raw.githubusercontent.com/ss-vidit/ss-vidit/main/assets/activity.svg" width="100%" alt="Shipping activity grid with an animated jet" />
 
 </div>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ss-vidit&theme=github_dark" alt="GitHub stats for ss-vidit">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ss-vidit&theme=github_dark" alt="Repository languages for ss-vidit">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ss-vidit&theme=dark&hide_border=true&background=0A0F0D&ring=34D399&fire=34D399&currStreakLabel=34D399&sideLabels=9AA4B2&dates=6B7280&currStreakNum=E5E7EB&sideNums=E5E7EB" alt="GitHub streak for ss-vidit">
+</p>
 
 ---
 
@@ -204,7 +226,10 @@ React, Node.js, Express, Java, DSA, and backend engineering.
 <a href="https://github.com/ss-vidit">
 <img src="https://img.shields.io/badge/GitHub-Follow-34D399?style=for-the-badge&logo=github&logoColor=white&labelColor=10131A" alt="GitHub"/>
 </a>
-<a href="mailto:YOUR_EMAIL_HERE">
+<a href="https://www.instagram.com/ss_prateek/">
+<img src="https://img.shields.io/badge/Instagram-Follow-34D399?style=for-the-badge&logo=instagram&logoColor=white&labelColor=10131A" alt="Instagram"/>
+</a>
+<a href="mailto:viditsinghsisodia@gmail.com">
 <img src="https://img.shields.io/badge/Email-Get%20in%20touch-34D399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10131A" alt="Email"/>
 </a>
 
